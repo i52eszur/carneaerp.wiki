@@ -1,1 +1,1 @@
-Bien Venido a carneaerp wiki!
+Bienvenido a carneaerp wiki!
